@@ -1,26 +1,34 @@
 SBOM Generation Report for Multiwoven EE
 ========================================
 
-Generated: Tue Jun 17 16:03:28 PDT 2025
+Generated: Thu Dec 18 17:38:25 EST 2025
 Tool: syft (CycloneDX JSON format)
-Version: v0.57.0
+Syft Version: syft
+1.38.2
+2025-12-09T20:56:03Z
+Homebrew
+provided]
+darwin/arm64
+go1.25.5
+gc
+16.1.0
+Release Version: v0.80.0
 
-## Direct Dependencies Count
+## Component Statistics
 
-### Server (Ruby/Rails)
-- Direct gems in Gemfile: 61
-- Total components in SBOM: 11218
+### Platform (Complete)
+- SBOM file: `sbom-complete-v0.80.0.json`
+- Total components: 1582
 
-### UI (React/TypeScript)
-- Direct dependencies: 96
-- Dev dependencies: 51
-- Total components in SBOM: 6983
+### Server
+- Path scanned: `server`
+- SBOM file: `sbom-server-v0.80.0.json`
+- Total components: 678
 
-### Integrations (Ruby Gem)
-- Total components in SBOM: 2231
-
-## Generated Files
-- `sbom-complete-v0.57.0.json` - Complete platform SBOM (includes all components)
+### UI
+- Path scanned: `ui`
+- SBOM file: `sbom-ui-v0.80.0.json`
+- Total components: 621
 
 ## Notes
 - Component counts above are from individual analysis during generation
